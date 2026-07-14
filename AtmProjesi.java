@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Ders5 {
+public class AtmProjesi {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int bakiye = 1000;
